@@ -1,0 +1,108 @@
+{
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "Kind of Blue",
+      "artist": "Miles Davis",
+      "release_year": 1959,
+      "genre": "Jazz",
+      "style_tags": ["Modal Jazz", "Cool Jazz", "Bebop"],
+      "tracks": [
+        {"name": "So What", "bpm": 116, "duration": "9:22"},
+        {"name": "Freddie Freeloader", "bpm": 120, "duration": "9:46"},
+        {"name": "Blue in Green", "bpm": 76, "duration": "5:37"},
+        {"name": "All Blues", "bpm": 108, "duration": "11:33"},
+        {"name": "Flamenco Sketches", "bpm": 82, "duration": "9:26"}
+      ],
+      "notes": "史上最畅销的爵士专辑之一，被认为是Miles Davis的代表作。"
+    },
+    {
+      "id": "sample-002",
+      "name": "The Dark Side of the Moon",
+      "artist": "Pink Floyd",
+      "release_year": 1973,
+      "genre": "Rock",
+      "style_tags": ["Progressive Rock", "Psychedelic Rock", "Concept Album"],
+      "tracks": [
+        {"name": "Speak to Me", "bpm": 78, "duration": "1:30"},
+        {"name": "Breathe", "bpm": 72, "duration": "2:43"},
+        {"name": "On the Run", "bpm": 132, "duration": "3:36"},
+        {"name": "Time", "bpm": 98, "duration": "6:53"},
+        {"name": "The Great Gig in the Sky", "bpm": 84, "duration": "4:44"},
+        {"name": "Money", "bpm": 126, "duration": "6:22"},
+        {"name": "Us and Them", "bpm": 68, "duration": "7:49"},
+        {"name": "Any Colour You Like", "bpm": 88, "duration": "3:26"},
+        {"name": "Brain Damage", "bpm": 70, "duration": "3:50"},
+        {"name": "Eclipse", "bpm": 70, "duration": "2:03"}
+      ],
+      "notes": "Pink Floyd最成功的概念专辑，在Billboard排行榜上停留了937周。"
+    },
+    {
+      "id": "sample-003",
+      "name": "Thriller",
+      "artist": "Michael Jackson",
+      "release_year": 1982,
+      "genre": "Pop",
+      "style_tags": ["Pop", "R&B", "Funk", "Post-Disco"],
+      "tracks": [
+        {"name": "Wanna Be Startin' Somethin'", "bpm": 122, "duration": "6:02"},
+        {"name": "Baby Be Mine", "bpm": 108, "duration": "4:20"},
+        {"name": "The Girl Is Mine", "bpm": 92, "duration": "3:42"},
+        {"name": "Thriller", "bpm": 118, "duration": "6:13"},
+        {"name": "Beat It", "bpm": 138, "duration": "4:18"},
+        {"name": "Billie Jean", "bpm": 117, "duration": "4:54"},
+        {"name": "Human Nature", "bpm": 94, "duration": "4:06"},
+        {"name": "P.Y.T. (Pretty Young Thing)", "bpm": 126, "duration": "3:59"},
+        {"name": "The Lady in My Life", "bpm": 88, "duration": "5:00"}
+      ],
+      "notes": "史上最畅销专辑，全球销量超过7000万张。"
+    },
+    {
+      "id": "sample-004",
+      "name": "Nevermind",
+      "artist": "Nirvana",
+      "release_year": 1991,
+      "genre": "Rock",
+      "style_tags": ["Grunge", "Alternative Rock", "Hard Rock"],
+      "tracks": [
+        {"name": "Smells Like Teen Spirit", "bpm": 117, "duration": "5:01"},
+        {"name": "In Bloom", "bpm": 104, "duration": "4:14"},
+        {"name": "Come as You Are", "bpm": 120, "duration": "3:39"},
+        {"name": "Breed", "bpm": 140, "duration": "3:03"},
+        {"name": "Lithium", "bpm": 124, "duration": "4:17"},
+        {"name": "Polly", "bpm": 100, "duration": "2:57"},
+        {"name": "Territorial Pissings", "bpm": 150, "duration": "2:22"},
+        {"name": "Drain You", "bpm": 126, "duration": "3:43"},
+        {"name": "Lounge Act", "bpm": 134, "duration": "2:36"},
+        {"name": "Stay Away", "bpm": 132, "duration": "3:32"},
+        {"name": "On a Plain", "bpm": 138, "duration": "3:16"},
+        {"name": "Something in the Way", "bpm": 68, "duration": "3:45"}
+      ],
+      "notes": "Nirvana的突破性专辑，将Grunge音乐带入主流。"
+    },
+    {
+      "id": "sample-005",
+      "name": "Random Access Memories",
+      "artist": "Daft Punk",
+      "release_year": 2013,
+      "genre": "Electronic",
+      "style_tags": ["Disco", "French House", "Electronic", "Synth-pop"],
+      "tracks": [
+        {"name": "Give Life Back to Music", "bpm": 116, "duration": "4:34"},
+        {"name": "The Game of Love", "bpm": 94, "duration": "5:22"},
+        {"name": "Giorgio by Moroder", "bpm": 110, "duration": "9:04"},
+        {"name": "Within", "bpm": 80, "duration": "3:48"},
+        {"name": "Instant Crush", "bpm": 122, "duration": "5:37"},
+        {"name": "Lose Yourself to Dance", "bpm": 100, "duration": "5:53"},
+        {"name": "Touch", "bpm": 90, "duration": "8:19"},
+        {"name": "Get Lucky", "bpm": 116, "duration": "6:08"},
+        {"name": "Beyond", "bpm": 88, "duration": "4:50"},
+        {"name": "Motherboard", "bpm": 92, "duration": "5:41"},
+        {"name": "Fragments of Time", "bpm": 104, "duration": "4:39"},
+        {"name": "Doin' It Right", "bpm": 106, "duration": "4:11"},
+        {"name": "Contact", "bpm": 138, "duration": "6:23"}
+      ],
+      "notes": "Daft Punk的最后一张录音室专辑，获得多项格莱美奖。"
+    }
+  ]
+}
